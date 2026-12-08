@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAMOS · DJ &amp; Producer · Presskit</title>
+<meta name="description" content="SAMOS: DJ &amp; Producer desde 2015. Co-founder de Xendo &amp; Xentido. House con groove, synths con alma de funk y jazz. Bio, videos, demos, rider y logos.">
+<meta name="theme-color" content="#2A0F13">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SAMOS · DJ &amp; Producer · Presskit">
+<meta property="og:description" content="House con groove, synths con alma de funk y jazz. Co-founder de Xendo &amp; Xentido.">
+<link rel="canonical" href="https://samosmusic.com/">
+<meta property="og:url" content="https://samosmusic.com/">
+<meta property="og:image" content="https://samosmusic.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Presskit web (EPK) de un DJ para enviar a programadores y agencias de booking. Muestra bio, artistas con los que compartió cabina en formato line-up, tracks de referencia con reproductor, un teaser de live set, galería de fotos con lightbox.  Diseño editorial oscuro con aire retro de los 80 y 90, líneas de velocidad en bordó profundo, crema y dorado con una tipografía display curva y gigante.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a European booking-agency EPK: editorial, dark, minimal, lots of presence and air
+   IDEA the printed artist one-sheet an agency hands a promoter, set like a club line-up poster
+   PICTURE full-screen hero: the studio portrait with the XENDO turntable, SAMOS set huge across it
+   COLOUR palette only: noche #2A0F13 ground, crema #F4EBDD ink, oro #D9B66B accent, vino #6E1F2A for panels and lines
+   TYPE Syne 800 for display (curved, with swing), DM Sans for text
+   LAYOUT phone first: photo, name, line, stacked sections; desktop: photo right half, name crossing into it, 12-column grid below */
+:root{--noche:#2A0F13;--vino:#6E1F2A;--crema:#F4EBDD;--oro:#D9B66B;--line:color-mix(in srgb,#F4EBDD 14%,transparent);--disp:Syne,"Arial Black",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-tap-highlight-color:transparent;accent-color:var(--oro)}
+::selection{background:var(--oro);color:var(--noche)}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+html{scrollbar-color:var(--vino) var(--noche)}
+
+html{scroll-padding-top:64px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noche);color:var(--crema);font:16px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.w{max-width:1280px;margin:0 auto;padding-inline:max(20px,5vw)}
+.sec{padding-block:clamp(72px,11vw,160px);border-top:1px solid var(--line)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:.95;letter-spacing:-.035em;margin:0}
+h2{font-size:clamp(46px,8vw,108px);transform:skewX(-10deg);transform-origin:0 100%}
+.rs{display:grid;gap:6px;padding:0}
+.rs i{display:block;height:3px;background:var(--oro)}
+.rs i:nth-child(2){height:5px;background:var(--vino)}
+.rs i:nth-child(3){height:8px;background:var(--oro)}
+.rs i:nth-child(4){height:12px;background:var(--vino)}
+.stats b{transform:skewX(-10deg);transform-origin:0 100%}
+.k{font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:var(--oro);margin:0 0 22px;display:flex;gap:14px;align-items:center}
+.k::after{content:"";height:1px;width:48px;background:var(--oro);opacity:.6}
+p{margin:0 0 1.1em;max-width:62ch}
+.mut{color:color-mix(in srgb,var(--crema) 72%,transparent)}
+.small{font-size:13px;color:color-mix(in srgb,var(--crema) 55%,transparent)}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(180deg,color-mix(in srgb,var(--noche) 70%,transparent),transparent);display:flex;align-items:center;gap:clamp(10px,1.7vw,24px);padding:14px max(20px,5vw);transition:background .3s}
+nav.on{background:color-mix(in srgb,var(--noche) 96%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .logo{margin-right:auto;display:block;line-height:0}
+nav .logo img{width:128px;height:auto}
+nav .lk{display:none;font-family:var(--disp);font-weight:600;font-size:14px;text-decoration:none;color:color-mix(in srgb,var(--crema) 75%,transparent)}
+nav .lk:hover{color:var(--oro)}
+.lang{position:relative}
+.lgb{display:flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--crema);font-family:var(--disp);font-weight:700;font-size:12px;cursor:pointer;letter-spacing:.04em}
+.lgb:hover,.lgb[aria-expanded="true"]{border-color:var(--oro);color:var(--oro)}
+.lgm{position:absolute;right:0;top:calc(100% + 8px);min-width:150px;background:var(--noche);border:1px solid var(--line);border-radius:14px;padding:6px;display:none;z-index:30;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.lgm.open{display:block}
+.lgm button{display:block;width:100%;text-align:left;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:var(--crema);font-family:var(--disp);font-weight:600;font-size:14px;cursor:pointer}
+.lgm button:hover,.lgm button[aria-current="true"]{background:var(--vino);color:var(--oro)}
+@media(max-width:1099px){nav .cta.fill{padding:0 14px;white-space:nowrap}.lgb{padding:0 10px}nav .logo img{width:112px}}
+@media(max-width:430px){#lgc{display:none}.lgb{width:44px;padding:0;justify-content:center}nav .logo img{width:104px}nav .cta.fill{padding:0 14px}nav>*{flex-shrink:0}nav .logo{flex-shrink:1}}
+.mb{width:44px;height:44px;border:1px solid var(--oro);border-radius:50%;background:transparent;display:grid;place-content:center;gap:5px;cursor:pointer;padding:0;flex:none}
+.mb i{display:block;width:18px;height:2px;background:var(--oro);transition:transform .25s,opacity .25s}
+.mb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mb[aria-expanded="true"] i:nth-child(2){opacity:0}.mb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:19;background:var(--noche);display:flex;flex-direction:column;justify-content:safe center;overflow-y:auto;gap:4px;padding:90px max(20px,5vw) 40px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.mm.open{opacity:1;visibility:visible}
+.mm a{display:flex;align-items:baseline;gap:14px;font-family:var(--disp);font-weight:800;font-size:clamp(26px,7.6vw,42px);line-height:1.15;color:var(--crema);text-decoration:none;transform:skewX(-10deg);transform-origin:0 100%;letter-spacing:-.02em;border-bottom:1px solid var(--line);padding:6px 0}
+.mm a span{font-size:13px;font-weight:600;color:var(--oro);letter-spacing:.1em}
+.mm a:hover,.mm a:focus-visible{color:var(--oro)}
+.ic{width:1.05em;height:1.05em;flex:none;display:inline-block;vertical-align:-.15em}
+.cta .ic{margin-inline:-2px}
+.meta a .ic,.rl a .ic{margin-left:4px;width:.95em;height:.95em}
+.lb button{display:grid;place-items:center}.lb button .ic{width:20px;height:20px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 22px;border:1px solid var(--oro);border-radius:999px;color:var(--oro);font-family:var(--disp);font-weight:700;font-size:14px;text-decoration:none;background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.cta:hover,.cta:focus-visible{background:var(--oro);color:var(--noche)}
+.cta.fill{background:var(--oro);color:var(--noche)}
+.cta.fill:hover,.cta.fill:focus-visible{background:transparent;color:var(--oro)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto;overflow:hidden}
+.hero .ph{position:absolute;inset:0 0 32% 0}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:55% 62%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,var(--noche) 100%)}
+.hero .tx{position:relative;width:100%;grid-row:2;padding-bottom:clamp(28px,5vw,56px)}
+.name{line-height:0;margin-left:-.4%}
+.name img{width:min(100%,1000px);height:auto}
+.line{font-family:var(--disp);font-weight:600;font-size:clamp(14px,1.7vw,18px);margin:24px 0 26px;display:flex;flex-wrap:wrap;gap:6px 0}
+.line span:not(:last-child)::after{content:"·";color:var(--oro);margin:0 .7em}
+@media(max-width:599px){.line{flex-direction:column;gap:4px}.line span::after{display:none}}
+.hbtn{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){
+ .hero .ph{inset:0}
+ .hero .ph img{object-position:50% 85%}
+ .hero .ph::after{background:linear-gradient(180deg,color-mix(in srgb,var(--noche) 55%,transparent) 0%,transparent 22%,transparent 42%,color-mix(in srgb,var(--noche) 70%,transparent) 70%,var(--noche) 100%)}
+ .hero .tx{grid-row:1/-1;align-self:end;text-align:center}
+ .name{margin-left:0}
+ .name img{margin:0 auto;width:min(70%,900px,100svh)}
+ .line,.hbtn{justify-content:center}
+ .line{margin-inline:auto}
+}
+
+/* bio */
+.bio{display:grid;gap:40px}
+.bio .lead{font-family:var(--disp);font-weight:700;font-size:clamp(28px,3.6vw,46px);line-height:1.05;letter-spacing:-.03em;max-width:18ch;color:var(--crema)}
+.bio .lead em{font-style:normal;color:var(--oro)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:12px}
+.stats div{padding:18px 12px 0 0}
+.stats b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(24px,6.4vw,40px);line-height:1;letter-spacing:-.03em;color:var(--oro)}
+.stats span{font-size:13px;color:color-mix(in srgb,var(--crema) 65%,transparent)}
+@media(min-width:900px){.bio{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,120px)}}
+
+/* line-up */
+.intl{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(20px,4vw,64px)}
+.intl li{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;font-size:clamp(19px,2.4vw,32px);line-height:1.1;padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.intl li small{font-family:"DM Sans",sans-serif;font-weight:400;letter-spacing:.04em;font-size:13px;color:var(--oro);white-space:nowrap}
+a.ig{text-decoration:none;color:inherit;background:linear-gradient(var(--oro),var(--oro)) 0 100%/0 2px no-repeat;transition:color .2s,background-size .25s}a.ig:hover,a.ig:focus-visible{color:var(--oro);background-size:100% 2px}@media(hover:none){a.ig{background-image:linear-gradient(color-mix(in srgb,var(--oro) 45%,transparent),color-mix(in srgb,var(--oro) 45%,transparent));background-size:100% 1px}}
+.intl li.more{font-family:"DM Sans",sans-serif;font-weight:400;font-size:clamp(17px,2vw,22px);letter-spacing:0;color:var(--oro);font-style:italic}
+.nac em.more{font-family:"DM Sans",sans-serif;font-weight:400;font-style:italic;color:var(--oro);letter-spacing:0;white-space:nowrap}
+.nacbox{margin-top:clamp(48px,7vw,88px);text-align:center;border:1px solid var(--line);padding:clamp(28px,5vw,64px) clamp(16px,4vw,56px)}
+.nacbox .k{justify-content:center}
+.nacbox .k::after{display:none}
+.nac{font-family:var(--disp);line-height:1.45;font-size:clamp(18px,2.4vw,30px);font-weight:700;letter-spacing:-.02em;text-wrap:balance;max-width:none}
+.nac span{white-space:nowrap;color:var(--crema)}
+.flag{width:36px;height:24px;border-radius:3px;vertical-align:middle}
+.globe{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;margin-left:.1em}
+.nacbox .k{max-width:none}
+.nac i{font-style:normal;color:var(--oro);margin:0 .45em;font-weight:500}
+
+/* listen */
+.lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.tl{margin-top:40px;border-top:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.pb{width:48px;height:48px;border-radius:50%;border:1px solid var(--oro);background:transparent;color:var(--oro);display:grid;place-items:center;cursor:pointer;grid-row:span 2}
+.pb svg{width:16px;height:16px;fill:currentColor}
+.pb:hover,.tr.playing .pb{background:var(--oro);color:var(--noche)}
+.pi.loading .pb{animation:pbl 1s ease-in-out infinite}@keyframes pbl{50%{opacity:.45}}
+.pi.err .pb{background:var(--vino);color:var(--crema)}
+@media (prefers-reduced-motion:reduce){.pi.loading .pb{animation:none;opacity:.6}}
+.pb:disabled{opacity:.35;cursor:not-allowed;background:transparent;color:var(--oro)}
+.tt{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.tt h3{font-size:clamp(20px,2.4vw,28px);font-weight:700;letter-spacing:-.02em}
+.tt .t{font-size:13px;color:var(--oro);white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar{position:relative;height:30px;cursor:pointer;display:flex;align-items:center;gap:2px}
+.bar i{flex:1;background:color-mix(in srgb,var(--crema) 22%,transparent);border-radius:1px}
+.bar i.p{background:var(--oro)}
+.meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:color-mix(in srgb,var(--crema) 60%,transparent)}
+.meta a{color:var(--oro);text-decoration:none;font-family:var(--disp);font-weight:700}
+.meta a:hover{text-decoration:underline}
+@media(min-width:700px){.tr{grid-template-columns:56px minmax(0,1fr) auto}.pb{width:56px;height:56px}.meta{grid-column:3;grid-row:1/span 2;justify-content:flex-end}}
+
+.ht{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px}
+.sub{font-family:var(--disp);font-weight:600;font-size:clamp(14px,1.4vw,18px);color:var(--oro)}
+/* releases */
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(20px,3vw,36px);margin-top:40px}
+.rc{display:block}
+.cv{position:relative;aspect-ratio:1;background:var(--vino);overflow:hidden;outline:1px solid var(--line)}
+.cv img,.cv svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv .pl{position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--oro);color:var(--noche);display:grid;place-items:center;transition:transform .2s}
+.cv .pl svg{position:static;width:18px;height:18px;fill:currentColor;margin-left:3px}
+.rc:hover .pl{transform:scale(1.08)}
+.cv .pb.pl{border:0;background:var(--oro);color:var(--noche);grid-row:auto;cursor:pointer}
+.cv .pb.pl svg{position:static;width:18px;height:18px}
+.bar.mini{height:22px;margin-top:10px}
+.rc .rl a{color:var(--oro);text-decoration:none}
+.rc .rl a:hover{text-decoration:underline}
+.rc h3{font-size:clamp(19px,1.8vw,23px);font-weight:700;letter-spacing:-.02em;margin-top:16px;line-height:1.15}
+.rc .by{font-size:14px;color:color-mix(in srgb,var(--crema) 70%,transparent);margin-top:6px}
+.rc .rl{font-size:13px;color:var(--oro);margin-top:4px;font-family:var(--disp);font-weight:600}
+/* live */
+.live{background:var(--vino);border-top:0}
+.live+.rs,#bio{border-top:0}
+.live .rs i{background:var(--noche)}
+.lv{display:grid;gap:32px;align-items:end}
+.yr{background:linear-gradient(180deg,var(--noche) 0 56%,transparent 56% 60%,var(--noche) 60% 68%,transparent 68% 74%,var(--noche) 74% 83%,transparent 83% 91%,var(--noche) 91%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transform:skewX(-10deg);transform-origin:0 100%;padding-right:.1em;font-family:var(--disp);font-weight:800;font-size:clamp(90px,calc((100vw - 48px)/3.7),300px);line-height:.8;color:var(--noche);letter-spacing:-.06em}
+.live h2{font-size:clamp(42px,6vw,84px)}
+.live .k{color:var(--crema)}
+.live .k::after{background:var(--crema)}
+.yr2{line-height:0;margin-bottom:clamp(20px,4vw,48px)}
+.yr2 img{width:100%;max-width:860px;height:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chips span{border:1px solid color-mix(in srgb,var(--crema) 45%,transparent);border-radius:999px;padding:6px 14px;font-family:var(--disp);font-weight:600;font-size:13px}
+.yr{font-size:clamp(80px,calc((min(100vw,1280px) - 48px)/3.8),310px)}
+@media(min-width:900px){.lvt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,120px);align-items:start}.lvt p:last-child{margin-top:0}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,26vw,210px);grid-auto-flow:dense;gap:8px;margin-top:40px}
+.gal button{padding:0;border:0;background:var(--vino);cursor:zoom-in;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal button:hover img{transform:scale(1.03)}
+.gal .t2{grid-row:span 2}
+.gal .w2{grid-column:span 2}
+@media(min-width:900px){.gal{grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(120px,13vw,190px);gap:10px}
+ .gal .t2,.gal .w2{grid-column:auto;grid-row:auto}
+ .gal .g1{grid-column:1/8;grid-row:span 3}.gal .g2{grid-column:8/13;grid-row:span 3}
+ .gal .g3{grid-column:1/5;grid-row:span 2}.gal .g4{grid-column:5/9;grid-row:span 2}.gal .g5{grid-column:9/13;grid-row:span 2}
+ .gal .g6{grid-column:1/6;grid-row:span 3}.gal .g7{grid-column:6/13;grid-row:span 3}
+ .gal .g8{grid-column:1/5;grid-row:span 2}.gal .g9{grid-column:5/9;grid-row:span 2}.gal .g10{grid-column:9/13;grid-row:span 2}
+ .gal .g11{grid-column:1/7;grid-row:span 2}.gal .g12{grid-column:7/13;grid-row:span 2}
+}
+.gal.st{grid-auto-rows:auto;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.gal.st button{aspect-ratio:2/3}
+.gal.st img{object-position:50% 30%}
+.est{margin-top:clamp(32px,5vw,64px)}
+/* rider */
+.rdr{display:grid;gap:12px;margin-top:40px}
+.rbox{border:1px solid var(--line);padding:clamp(20px,3vw,36px)}
+.rt{font-family:var(--disp);font-weight:800;font-size:clamp(20px,2.4vw,28px);transform:skewX(-10deg);transform-origin:0 100%;color:var(--oro);margin:0 0 14px}
+.rbox ul{list-style:none;margin:0;padding:0}
+.rbox li{padding:12px 0 12px 22px;border-top:1px solid var(--line);position:relative;font-size:15px;line-height:1.5}
+.rbox li::before{content:"";position:absolute;left:0;top:20px;width:10px;height:3px;background:var(--oro);transform:skewX(-20deg)}
+.rbox li b{font-family:var(--disp);font-weight:700;color:var(--crema)}
+@media(min-width:900px){.rdr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* logo */
+.lgs{display:grid;gap:12px;margin-top:40px}
+.lg{border:1px solid var(--line)}
+.lgp{aspect-ratio:16/7;display:grid;place-items:center;padding:8%}
+.lgp img{width:100%;height:auto}
+.lgi{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;font-family:var(--disp);font-weight:700;font-size:14px}
+.lgi .dl{display:flex;gap:8px}.lgi .cta{min-height:36px;padding:0 14px;font-size:12px}
+.lgn{margin-top:16px;font-size:13px;color:color-mix(in srgb,var(--crema) 60%,transparent)}
+@media(min-width:900px){.lgs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* videos */
+.vids{display:grid;gap:10px;margin-top:40px}
+.vd{position:relative;aspect-ratio:16/9;background:var(--vino);overflow:hidden}
+.vd video{width:100%;height:100%;object-fit:cover;display:block}
+.vd .snd{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--oro);background:color-mix(in srgb,var(--noche) 70%,transparent);color:var(--oro);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.vd .snd:hover,.vd .snd:focus-visible,.vd.on .snd{background:var(--oro);color:var(--noche)}
+.vd .snd .on{display:none}.vd.on .snd .on{display:block}.vd.on .snd .off{display:none}
+.vd .vt{position:absolute;left:14px;bottom:14px;font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.02em;color:var(--crema);text-shadow:0 1px 8px rgba(0,0,0,.7);pointer-events:none}
+@media(min-width:900px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}.vids .vd:first-child{grid-column:1/-1}}
+.lb{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--noche) 96%,transparent);display:none;align-items:center;justify-content:center;padding:64px 12px}
+.lb.open{display:flex}
+.lb img{max-height:100%;max-width:100%;object-fit:contain}
+.lb button{position:absolute;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:var(--noche);color:var(--crema);font-size:18px;cursor:pointer}
+.lb .x{top:10px;right:10px}.lb .pv{left:10px;top:50%;transform:translateY(-50%)}.lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+.lb p{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:13px;margin:0 auto;color:color-mix(in srgb,var(--crema) 70%,transparent)}
+
+/* booking */
+.bk{display:grid;gap:48px}
+.bk h2{font-size:clamp(44px,calc((100vw - 48px)/7),150px);letter-spacing:-.05em}
+.cl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cl li{border-bottom:1px solid var(--line)}
+.cl a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:20px 0;text-decoration:none}
+.cl small{grid-column:1/-1;font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:var(--oro)}
+.cl strong{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;font-size:clamp(22px,3.4vw,38px);line-height:1.1;overflow-wrap:anywhere}
+.cl .ar{font-size:22px;color:var(--oro);transition:transform .2s}
+.cl a:hover .ar{transform:translateX(6px)}
+.cl a:hover strong{color:var(--oro)}
+@media(min-width:900px){.bk{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}}
+footer{border-top:1px solid var(--line);padding-block:28px}
+footer .soc{display:flex;flex-wrap:wrap;gap:10px}footer .soc .cta{min-height:40px;padding:0 18px;font-size:13px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:color-mix(in srgb,var(--crema) 55%,transparent)}
+
+/* subtle scroll reveal: progressive, content stays fully visible where unsupported */
+@supports (animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes rv{from{opacity:.001;transform:translateY(28px)}}
+ }
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:1100px){nav .lk{display:inline;white-space:nowrap}.mb,.mm{display:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Secciones">
+  <a class="logo" href="#top" aria-label="Samos, inicio"><img src="logo/samos-logo-nav.svg" alt="" width="586" height="126"></a>
+  <a class="lk" href="#bio" data-t="nBio">Bio</a>
+  <a class="lk" href="#videos" data-t="nVid">Videos</a>
+  <a class="lk" href="#escucha" data-t="nDem">Demos</a>
+  <a class="lk" href="#releases" data-t="nRel">Releases</a>
+  <a class="lk" href="#cabina" data-t="nRef">Lineups</a>
+  <a class="lk" href="#live" data-t="nLive">Live 2027</a>
+  <a class="lk" href="#fotos" data-t="nPh">Photos</a>
+  <a class="lk" href="#rider" data-t="nRider">Rider</a>
+  <a class="lk" href="#logo" data-t="nLogo">Logo</a>
+  <div class="lang" id="lang"><button type="button" class="lgb" id="lgb" aria-haspopup="true" aria-expanded="false" aria-label="Idioma / Language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19M4.5 7h15M4.5 17h15"/></svg><span id="lgc">ES</span></button><div class="lgm" id="lgm" role="menu"><button type="button" role="menuitem" data-l="es">Español</button><button type="button" role="menuitem" data-l="en">English</button><button type="button" role="menuitem" data-l="pt">Português</button><button type="button" role="menuitem" data-l="zh">中文</button></div></div>
+  <a class="cta fill" href="#escucha"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M8.2 4.6c-.9-.6-2.2 0-2.2 1.2v12.4c0 1.2 1.3 1.8 2.2 1.2l9.6-6.2c.9-.6.9-1.8 0-2.4z"/></svg>Play</a>
+  <button type="button" class="mb" id="mb" aria-label="Abrir menú" aria-expanded="false" aria-controls="mm"><i></i><i></i><i></i></button>
+</nav>
+<div class="mm" id="mm" aria-label="Menú">
+  <a href="#bio"><span>01</span><b data-t="nBio">Bio</b></a>
+  <a href="#videos"><span>02</span><b data-t="nVid">Videos</b></a>
+  <a href="#escucha"><span>03</span><b data-t="nDem">Demos</b></a>
+  <a href="#releases"><span>04</span><b data-t="nRel">Releases</b></a>
+  <a href="#cabina"><span>05</span><b data-t="nRef">Lineups</b></a>
+  <a href="#live"><span>06</span><b data-t="nLive">Live 2027</b></a>
+  <a href="#fotos"><span>07</span><b data-t="nPh">Photos</b></a>
+  <a href="#rider"><span>08</span><b data-t="nRider">Rider</b></a>
+  <a href="#logo"><span>09</span><b data-t="nLogo">Logo</b></a>
+</div>
+
+<header class="hero" id="top">
+  <div class="ph"><img src="img/vivo-hero.jpg" alt="Samos de espaldas en la cabina frente a la pista llena" fetchpriority="high"></div>
+  <div class="tx w">
+    <h1 class="name"><img src="logo/samos-logo-crema.svg" alt="SAMOS" width="586" height="126"></h1>
+    <p class="line"><span>DJ &amp; Producer</span><span>Co-Founder Xendo &amp; Xentido</span><span>Melomaniac</span></p>
+    <div class="hbtn"><a class="cta fill" href="#escucha"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M8.2 4.6c-.9-.6-2.2 0-2.2 1.2v12.4c0 1.2 1.3 1.8 2.2 1.2l9.6-6.2c.9-.6.9-1.8 0-2.4z"/></svg>Play</a></div>
+  </div>
+</header>
+<div class="rs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<section class="sec" id="bio">
+  <div class="w bio">
+    <div class="rv">
+      <p class="k">Bio</p>
+      <p class="lead" data-t="lead">House en la esencia. Bajos con <em>groove</em> y synths con alma de funk y jazz.</p>
+    </div>
+    <div class="rv">
+      <p data-t="b1">Desde 2015, Samos construye sets que cruzan el Electro, el Minimal, el Tech House y el Trance sin soltar nunca su punto de partida: el House. Es un DJ que escucha la pista y arma el recorrido con paciencia, cuidando el pulso de principio a fin.</p>
+      <p data-t="b2">Su sonido tiene identidad propia. Bajos con mucho groove, synths melódicos con influencias del funk y el jazz, y una calidez que se siente en la pista. Elegante, profundo y siempre bailable.</p>
+      <p data-t="b3">Es co-fundador de Xendo, un proyecto que produce eventos, impulsa a nuevas generaciones de DJs y edita lanzamientos digitales. También es co-fundador de Xentido, el primer bar de escucha del Alto Valle: un lugar que aporta a la comunidad, abre la escucha más allá de la electrónica e impulsa la cultura del vinilo en la región.</p>
+      <p class="mut" data-t="b4">Hoy prepara su Live Set 2027: 100% música propia, el próximo capítulo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="videos">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k" data-t="kVid">En la cabina</p><h2>Videos</h2></div>
+    </div>
+    <div class="vids" id="vids"></div>
+  </div>
+</section>
+
+<section class="sec" id="escucha">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k" data-t="kDem">Tracks de referencia</p><div class="ht"><h2>Demos</h2><span class="sub">Fresh from the studio</span></div></div>
+      <a class="cta" href="https://soundcloud.com/samosmusic" target="_blank" rel="noopener">SoundCloud<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="tl rv" id="tl"></div>
+    
+  </div>
+</section>
+
+<section class="sec" id="releases">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k" data-t="kRel">Lanzamientos</p><div class="ht"><h2>Releases</h2><span class="sub">(Remixes)</span></div></div>
+    </div>
+    <div class="rel rv" id="rel"></div>
+  </div>
+</section>
+
+<section class="sec" id="cabina">
+  <div class="w">
+    <div class="rv"><h2 style="font-size:clamp(28px,3.8vw,50px)">Shared the booth with <svg class="globe" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="5"><g stroke="#6E1F2A" transform="translate(3 3)"><circle cx="30" cy="30" r="26"/><ellipse cx="30" cy="30" rx="11" ry="26"/><path d="M4 30h52M9 17h42M9 43h42"/></g><g stroke="#F4EBDD"><circle cx="30" cy="30" r="26"/><ellipse cx="30" cy="30" rx="11" ry="26"/><path d="M4 30h52"/><path d="M9 17h42M9 43h42" stroke="#D9B66B"/></g></g></svg></h2></div>
+    <p class="k" style="margin-top:44px" data-t="intl">Internacionales</p>
+    <ul class="intl rv" id="intl" style="margin-top:0"></ul>
+    <div class="nacbox rv">
+      <p class="k"><svg class="flag" viewBox="0 0 27 18" role="img" aria-label="Argentina"><rect width="27" height="18" fill="#74ACDF"/><rect y="6" width="27" height="6" fill="#fff"/><circle cx="13.5" cy="9" r="2" fill="#F6B40E"/></svg></p>
+      <p class="nac" id="nac"></p>
+    </div>
+  </div>
+</section>
+
+<div class="rs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<section class="sec live" id="live">
+  <div class="w lv">
+    <div class="yr2 rv"><img src="logo/2027.svg" alt="2027" width="440" height="130"></div>
+    <div class="rv lvt">
+      <div><p class="k" data-t="soon">Próximamente</p>
+      <h2>Live Set</h2></div>
+      <div><div class="chips" style="margin-top:0"><span data-t="c1">100% material propio</span><span data-t="c2">En desarrollo</span><span data-t="c3">Estreno 2027</span></div>
+      <p data-t="liveP">Samos está construyendo un formato Live Set con música 100% propia. Por eso hoy hay pocos lanzamientos recientes: la idea es que la performance suene completamente fresca cuando llegue a la pista.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fotos">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k" data-t="kGal">Galería</p><h2 data-t="hGal">En vivo</h2></div>
+      <a class="cta" id="hiresTop" href="https://drive.google.com/drive/folders/1W0CM_Trb8-_cFxKiCmhpfRTkWl97j6Ef" target="_blank" rel="noopener">Photos HD<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+    </div>
+    <div class="gal" id="gal"></div>
+    <div class="gal st est" id="galSt"></div>
+  </div>
+</section>
+
+<section class="sec" id="rider">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k" data-t="kRider">Requisitos</p><h2>Rider</h2></div>
+    </div>
+    <div class="rdr rv">
+      <div class="rbox"><p class="rt" data-t="rTech">Setup técnico</p><ul><li data-t="t1"><b>Players:</b> Pioneer CDJ-3000, CDJ-2000NXS2 o XDJ-1000MK2 (mínimo 2, linkeadas en red)</li><li data-t="t2"><b>Formato:</b> USB (rekordbox)</li><li data-t="t3"><b>Mixer:</b> Allen &amp; Heath Xone:96, Pioneer DJM-900NXS2 o DJM-V10</li><li data-t="t4"><b>Monitores:</b> 2 monitores de cabina con control de volumen independiente</li></ul></div>
+      <div class="rbox"><p class="rt" data-t="rHosp">Hospitalidad</p><ul><li data-t="h1">Agua sin gas fría y gaseosas sin límite</li><li data-t="h2">Bebidas de la barra sin límite</li><li data-t="h3">Ventilador en la cabina</li><li data-t="h4">Cenicero</li><li data-t="h5">Guest list free</li><li data-t="h6">Traslado, alojamiento y viáticos de comida</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="logo">
+  <div class="w">
+    <div class="lhead rv">
+      <div><p class="k">For flyers</p><h2>Logo</h2></div>
+    </div>
+    <div class="lgs rv">
+      <div class="lg"><div class="lgp" style="background:var(--noche)"><img src="logo/samos-logo-crema.png" alt="Logo SAMOS versión Crema" loading="lazy"></div><div class="lgi"><span data-t="cCrema">Crema</span><span class="dl"><a class="cta dlb" href="logo/samos-logo-crema.png" download="SAMOS-logo-crema.png" data-name="SAMOS-logo-crema.png">PNG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a><a class="cta dlb" href="logo/samos-logo-crema.svg" download="SAMOS-logo-crema.svg" data-name="SAMOS-logo-crema.svg">SVG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a></span></div></div>
+      <div class="lg"><div class="lgp" style="background:var(--noche)"><img src="logo/samos-logo-oro.png" alt="Logo SAMOS versión Oro" loading="lazy"></div><div class="lgi"><span data-t="cOro">Oro</span><span class="dl"><a class="cta dlb" href="logo/samos-logo-oro.png" download="SAMOS-logo-oro.png" data-name="SAMOS-logo-oro.png">PNG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a><a class="cta dlb" href="logo/samos-logo-oro.svg" download="SAMOS-logo-oro.svg" data-name="SAMOS-logo-oro.svg">SVG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a></span></div></div>
+      <div class="lg"><div class="lgp" style="background:var(--crema)"><img src="logo/samos-logo-noche.png" alt="Logo SAMOS versión Noche" loading="lazy"></div><div class="lgi"><span data-t="cNoche">Noche</span><span class="dl"><a class="cta dlb" href="logo/samos-logo-noche.png" download="SAMOS-logo-noche.png" data-name="SAMOS-logo-noche.png">PNG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a><a class="cta dlb" href="logo/samos-logo-noche.svg" download="SAMOS-logo-noche.svg" data-name="SAMOS-logo-noche.svg">SVG<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a></span></div></div>
+    </div>
+    <p class="lgn" data-t="lgn">PNG con fondo transparente (2400 px) y SVG vectorial para imprimir en cualquier tamaño.</p>
+  </div>
+</section>
+
+<footer><div class="w"><span>SAMOS · Presskit 2026</span><span class="soc"><a class="cta" href="https://www.instagram.com/samosmusic/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="cta" href="https://soundcloud.com/samosmusic" target="_blank" rel="noopener"><svg width="18" height="16" viewBox="0 0 26 16" fill="currentColor" aria-hidden="true"><path d="M14 2.5a6 6 0 0 1 6 5.2A3.6 3.6 0 1 1 21.4 15H14zM11 4h1.6v11H11zM8 6h1.6v9H8zM5 7.5h1.6V15H5zM2 9.5h1.6V15H2z"/></svg>SoundCloud</a></span></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <img id="lbImg" alt="">
+  <button class="x" id="lbX" type="button" aria-label="Cerrar"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="pv" id="lbP" type="button" aria-label="Foto anterior"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="nx" id="lbN" type="button" aria-label="Foto siguiente"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <p id="lbC"></p>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+
+const nav=$("nav");
+const mb=$("mb"),mm=$("mm");
+const setMenu=o=>{mm.classList.toggle("open",o);mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú");document.body.style.overflow=o?"hidden":"";nav.classList.toggle("on",o||scrollY>40);};
+mb.addEventListener("click",()=>setMenu(!mm.classList.contains("open")));
+mm.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("keydown",e=>{if(e.key==="Escape"&&mm.classList.contains("open"))setMenu(false);});
+const onScroll=()=>nav.classList.toggle("on",scrollY>40);
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+const intl=["Mihai Popoviciu","Yaya","Toman","Kolombo","Di Chiara Brothers","Los Suruba","Fran Bortolossi","Jizz","Lexlay","Mathias Kaden"];
+/* Instagram: poné el usuario sin @ en IG (ej. "Toman":"tomanmusic") y el nombre pasa a ser link */
+const IG={"Mihai Popoviciu": "mihai_popoviciu", "Yaya": "yaya_tamango", "Toman": "tomanmusic", "Kolombo": "kolombo_music", "Di Chiara Brothers": "dichiarabrothers_", "Los Suruba": "los_suruba", "Fran Bortolossi": "franbortolossi", "Lexlay": "_lexlay_", "Mathias Kaden": "mathiaskaden", "Franco Cinelli": "francocinelli", "Nacho Bolognani": "nachobolognani", "Jorge Savoretti": "jorgesavoretti", "Momo Trosman": "momotrosman", "Jay De Lys": "jaydelysmusic", "Lolu Menayed": "lolumenayed", "Dellacasa": "dellacasa_", "Alexis Cabrera": "alexiscabreramusic", "Mai Iachetti": "mai.iachetti", "Mariche": "marichemusic_", "Federico Molinari": "federico__molinari_", "Fede Aliprandi": "fedealiprandi", "Rigzz": "rigzz._", "Tomas Saenz": "tomassaenz", "Furz": "furzmusic", "Light Blue File": "lightbluefile", "Prodot": "prodot__", "Agus Ferreyra": "agusferreyra.music", "Trentz": "trentz.dj", "Ariel Rodz": "_arielrodz_", "Dino Ross": "dinorossmusic"};
+const who=n=>IG[n]?`<a class="ig" href="https://www.instagram.com/${encodeURIComponent(IG[n])}/" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n);
+$("intl").innerHTML=intl.map(n=>`<li><span>${who(n)}</span></li>`).join("")+`<li class="more" data-t="more">Entre otros...</li>`;
+const nac=["Franco Cinelli","Nacho Bolognani","Jorge Savoretti","Momo Trosman","Jay De Lys","Lolu Menayed","Dellacasa","Alexis Cabrera","Mai Iachetti","Mariche","Federico Molinari","Fede Aliprandi","Rigzz","Tomas Saenz","Furz","Light Blue File","Prodot","Agus Ferreyra","Trentz","Ariel Rodz","Dino Ross"];
+$("nac").innerHTML=nac.map(n=>`<span>${who(n)}</span>`).join("<i>/</i> ")+`<i>/</i> <em class="more" data-t="more">Entre otros...</em>`;
+
+/* tracks: set mp3 to a file path (e.g. "audio/track1.mp3") to enable the player */
+const tracks=[
+  {t:"Audio Game",g:"Unreleased",mp3:"audio/audio-game.mp3",d:"5:34",wf:[84, 84, 84, 77, 84, 83, 82, 96, 95, 99, 97, 42, 35, 90, 94, 96, 95, 94, 73, 63, 89, 93, 94, 92, 93, 81, 8, 16, 47, 71, 76, 47, 8, 8, 8, 13, 13, 14, 32, 95, 95, 89, 53, 100, 94, 97, 89, 98, 96, 76, 91, 95, 93, 95, 98, 95, 95, 95, 90, 92, 96, 92, 97, 91, 48, 89, 99, 100, 98, 67, 28, 10],sc:"https://soundcloud.com/samosmusic/e2bdf19e-6250-46e6-b1bc-f36315893c26/s-RkyhYXakb22"},
+  {t:"106",g:"Unreleased",mp3:"audio/106.mp3",d:"5:42",wf:[72, 76, 76, 75, 75, 76, 74, 97, 91, 98, 97, 76, 51, 98, 98, 98, 92, 99, 98, 88, 92, 96, 98, 98, 60, 69, 97, 97, 92, 97, 80, 80, 85, 97, 99, 97, 92, 51, 54, 78, 50, 50, 96, 95, 91, 95, 97, 96, 51, 92, 97, 98, 92, 97, 97, 92, 79, 72, 96, 97, 91, 96, 82, 23, 82, 100, 99, 100, 93, 47, 35, 34],sc:"https://soundcloud.com/samosmusic/samos-106-master-dance-club-1/s-lFeDSpgNBBU"},
+  {t:"Get Down",g:"Unreleased",mp3:"audio/get-down.mp3",d:"6:21",wf:[60, 62, 59, 58, 64, 28, 66, 65, 54, 26, 56, 54, 74, 74, 75, 73, 68, 73, 72, 74, 76, 75, 47, 64, 77, 73, 77, 71, 50, 72, 76, 71, 75, 62, 63, 74, 73, 78, 73, 36, 8, 44, 46, 20, 22, 26, 20, 27, 35, 34, 42, 58, 60, 75, 69, 75, 51, 72, 72, 68, 74, 71, 41, 75, 75, 82, 97, 100, 98, 78, 31, 15],sc:"https://soundcloud.com/samosmusic/samos-get-down/s-RFLel6Pht3j"},
+  {t:"Grecia",g:"Unreleased",mp3:"audio/grecia.mp3",d:"6:33",wf:[79, 77, 77, 77, 75, 75, 75, 80, 73, 80, 58, 87, 100, 94, 97, 97, 92, 93, 95, 89, 96, 80, 79, 93, 90, 94, 94, 86, 65, 61, 65, 65, 65, 12, 16, 17, 17, 18, 33, 95, 81, 86, 91, 93, 70, 92, 97, 82, 80, 100, 91, 91, 80, 89, 63, 62, 68, 72, 88, 98, 74, 95, 95, 89, 95, 95, 88, 95, 81, 74, 51, 8],sc:""},
+];
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const PLAY='<svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const N=72;
+$("tl").innerHTML=tracks.map((k,i)=>`<div class="tr pi" data-i="${i}">
+ <button class="pb" type="button" aria-label="Reproducir ${esc(k.t)}" ${k.mp3?"":"disabled title='Audio próximamente'"}>${PLAY}</button>
+ <div><div class="tt"><h3>${esc(k.t)}</h3><span class="t">${k.mp3?(k.d||"0:00"):""}</span></div>
+ <div class="bar" aria-hidden="true">${Array.from({length:N},(_,j)=>`<i style="height:${k.wf?Math.max(8,k.wf[j]):Math.round(18+80*Math.abs(Math.sin(j*.23+i*2))*(.45+.55*rnd()))}%"></i>`).join("")}</div></div>
+ <div class="meta"><span>${esc(k.g)}</span>${k.sc?`<a href="${esc(k.sc)}" target="_blank" rel="noopener">SoundCloud<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`:""}</div>
+</div>`).join("");
+
+const rels=[
+  {t:"Weekbren",v:"Samos Remix",a:"Keny G",l:"",y:"",u:"",img:"",via:"",mp3:"audio/weekbren-samos-remix.mp3",d:"5:52",wf:[81, 81, 81, 82, 80, 81, 82, 87, 77, 37, 13, 14, 75, 98, 98, 70, 100, 92, 79, 95, 91, 68, 78, 98, 92, 55, 39, 11, 63, 94, 95, 62, 100, 87, 81, 95, 96, 81, 75, 73, 67, 79, 20, 40, 86, 88, 74, 82, 41, 31, 92, 90, 81, 95, 93, 77, 71, 97, 95, 95, 94, 85, 89, 91, 94, 89, 95, 85, 86, 86, 73, 8]},
+  {t:"Cosas Simples",v:"Samos Remix",a:"Xuacu",l:"",y:"",u:"https://soundcloud.com/moskalus/premiere-xuacu-cosas-simples-samos-remix-urban-garden-recordings",img:"",via:"SoundCloud"}
+];
+const cover=(k,i)=>`<svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="${i%2?"#2A0F13":"#6E1F2A"}"/>${[0,1,2,3,4,5].map(j=>`<rect x="0" y="${150+j*22}" width="300" height="${3+j*2.4}" fill="#D9B66B" opacity="${.35+j*.1}"/>`).join("")}<circle cx="150" cy="118" r="70" fill="none" stroke="#F4EBDD" stroke-opacity=".9" stroke-width="2"/><circle cx="150" cy="118" r="12" fill="#D9B66B"/><text x="20" y="38" fill="#F4EBDD" font-family="Syne,sans-serif" font-weight="800" font-size="15" letter-spacing="1">${esc((k.l||"Samos Remix").toUpperCase())}</text></svg>`;
+const T0=tracks.length;
+$("rel").innerHTML=rels.map((k,i)=>`<div class="rc${k.mp3?" pi":""}" data-i="${T0+i}"><div class="cv">${k.img?`<img src="${esc(k.img)}" alt="Tapa de ${esc(k.t)}" loading="lazy">`:cover(k,i)}${k.mp3?`<button class="pb pl" type="button" aria-label="Reproducir ${esc(k.t)}">${PLAY}</button>`:(k.u?`<a class="pl" href="${esc(k.u)}" target="_blank" rel="noopener" aria-label="Escuchar ${esc(k.t)} en ${esc(k.via)}">${PLAY}</a>`:"")}</div>${k.mp3?`<div class="bar mini">${k.wf.map(v=>`<i style="height:${v}%"></i>`).join("")}</div>`:""}<h3>${esc(k.t)}${k.v?` <span style="color:var(--oro)">(${esc(k.v)})</span>`:""}</h3><p class="by" style="margin-bottom:0">${esc(k.a)}${k.mp3?` · <span class="t">${esc(k.d)}</span>`:""}</p><p class="rl" style="margin:4px 0 0">${[k.l,k.y].filter(Boolean).map(esc).join(" · ")}${k.u?`${k.l||k.y?" · ":""}<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.via)}<svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`:""}</p></div>`).join("");
+const all=[...tracks,...rels];
+const audio=new Audio();audio.preload="none";let cur=-1;
+const fmt=s=>isFinite(s)?Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0"):"0:00";
+const rowEl=i=>document.querySelector(`.pi[data-i="${i}"]`);
+const paint=()=>{if(cur<0)return;const r=rowEl(cur),p=audio.duration?audio.currentTime/audio.duration:0;
+  const bs=r.querySelectorAll(".bar i");bs.forEach((b,j)=>b.classList.toggle("p",j/bs.length<p));
+  const t=r.querySelector(".t");if(t)t.textContent=fmt(audio.currentTime)+" / "+fmt(audio.duration);};
+const setBtn=()=>document.querySelectorAll(".pi").forEach(r=>{const on=+r.dataset.i===cur&&!audio.paused;r.classList.toggle("playing",on);r.querySelector(".pb").innerHTML=on?PAUSE:PLAY;});
+const ld=on=>{const r=cur>=0&&rowEl(cur);if(r)r.classList.toggle("loading",on);};
+audio.addEventListener("waiting",()=>ld(true));
+["playing","pause","canplay"].forEach(ev=>audio.addEventListener(ev,()=>ld(false)));
+audio.addEventListener("error",()=>{ld(false);const r=cur>=0&&rowEl(cur);if(r){r.classList.add("err");setTimeout(()=>r.classList.remove("err"),2500);}cur=-1;audio.removeAttribute("src");setBtn();});
+audio.addEventListener("timeupdate",paint);audio.addEventListener("play",setBtn);audio.addEventListener("pause",setBtn);audio.addEventListener("ended",setBtn);
+document.querySelectorAll(".pi").forEach(r=>{const i=+r.dataset.i;
+  r.querySelector(".pb").addEventListener("click",async()=>{if(!all[i].mp3)return;
+    if(cur!==i){cur=i;audio.src=all[i].mp3;}
+    try{if(audio.paused){ld(true);await audio.play();}else audio.pause();}catch(e){ld(false);setBtn();}});
+  r.querySelector(".bar").addEventListener("click",e=>{if(cur!==i||!audio.duration)return;const b=e.currentTarget.getBoundingClientRect();audio.currentTime=(e.clientX-b.left)/b.width*audio.duration;paint();});
+});
+
+const pics=[["vivo-01","Pista llena al aire libre, vista desde la cabina","w"],["vivo-02","Set al aire libre en luz verde","t"],["vivo-03","Primer plano en la cabina","t"],["vivo-04","Manos en el Xone:96","w"],["vivo-05","Láseres cruzados sobre la pista","w"],["vivo-06","Pista llena bajo el truss","t"],["vivo-07","Club en luz azul desde atrás","w"],["vivo-08","Cabina bajo el neón","t"],["vivo-09","Pista en luz azul con láseres","s"],["vivo-10","Pioneer en primer plano","s"],["vivo-11","B2B frente a la pista","w"],["vivo-12","Túnel de láseres en blanco y negro","w"],
+["retrato-xendo","Sesión de estudio con el tornamesa de Xendo","x"],["retrato","Sesión de estudio","x"],["retrato-radio","Sesión de estudio con radio y teléfono retro","x"]];
+const nLive=pics.findIndex(p=>p[2]==="x");
+const btn=([f,a,k],i)=>`<button type="button" class="g${i+1}${k==="w"?" w2":""}${k==="t"?" t2":""}" data-i="${i}" aria-label="Ampliar: ${esc(a)}"><img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async"></button>`;
+$("gal").innerHTML=pics.slice(0,nLive).map(btn).join("");
+$("galSt").innerHTML=pics.slice(nLive).map((p,j)=>btn(p,nLive+j)).join("");
+const lb=$("lb");let li=0,last=null;
+let g0=0,gN=0;const show=i=>{const n=gN-g0;li=g0+((i-g0)%n+n)%n;$("lbImg").src=`img/${pics[li][0]}.jpg`;$("lbImg").alt=pics[li][1];$("lbC").textContent=`${li-g0+1} / ${n} · ${pics[li][1]}`;};
+const openLb=i=>{last=document.activeElement;[g0,gN]=i<nLive?[0,nLive]:[nLive,pics.length];show(i);lb.classList.add("open");document.body.style.overflow="hidden";$("lbX").focus();};
+const closeLb=()=>{lb.classList.remove("open");document.body.style.overflow="";last&&last.focus();};
+document.querySelectorAll(".gal button").forEach(b=>b.addEventListener("click",()=>openLb(+b.dataset.i)));
+$("lbX").addEventListener("click",closeLb);$("lbP").addEventListener("click",()=>show(li-1));$("lbN").addEventListener("click",()=>show(li+1));
+lb.addEventListener("click",e=>{if(e.target===lb)closeLb();});
+addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")closeLb();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1);});
+let tx=0;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(li+(d<0?1:-1));});
+
+const vids=[["drop-a","Video 1"],["drop-b","Video 2"],["drop-e","Video 3"]];
+const offI='<svg class="off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l5 5M22 9l-5 5"/></svg>';
+const onI='<svg class="on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+$("vids").innerHTML=vids.map(([f,t])=>`<div class="vd"><video src="video/${f}.mp4" poster="video/${f}.jpg" muted loop playsinline preload="none"></video><button type="button" class="snd" aria-label="Activar sonido: ${esc(t)}" aria-pressed="false">${offI}${onI}</button></div>`).join("");
+const vds=[...document.querySelectorAll(".vd")];
+const muteAll=()=>vds.forEach(d=>{d.querySelector("video").muted=true;d.classList.remove("on");d.querySelector(".snd").setAttribute("aria-pressed","false");});
+vds.forEach(d=>{const v=d.querySelector("video"),b=d.querySelector(".snd");
+  b.addEventListener("click",()=>{const turnOn=v.muted;muteAll();if(turnOn){v.muted=false;d.classList.add("on");b.setAttribute("aria-pressed","true");audio.pause();v.play().catch(()=>{});}});
+});
+audio.addEventListener("play",muteAll);
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{});}else{v.pause();}}),{threshold:.45});vds.forEach(d=>io.observe(d.querySelector("video")));}
+
+let dlNs;const dlP=(window.claude&&claude.use)?claude.use("downloads").then(d=>dlNs=d).catch(()=>null):Promise.resolve(null);
+document.querySelectorAll(".dlb").forEach(a=>a.addEventListener("click",async e=>{
+  if(!dlNs)return;e.preventDefault();
+  try{const b=await (await fetch(a.getAttribute("href"))).blob();await dlNs.save({filename:a.dataset.name,data:b});}
+  catch(err){if(err&&err.code==="declined")return;window.open(a.href,"_blank","noopener");}
+}));
+
+const I18N={"es": {}, "en": {"lead": "House at the core. Basslines with <em>groove</em> and synths with a funk and jazz soul.", "b1": "Since 2015, Samos has been building sets that move through Electro, Minimal, Tech House and Trance without ever letting go of where it all starts: House. He's a DJ who listens to the room and shapes the journey with patience, keeping the pulse from start to finish.", "b2": "His sound has its own identity. Groove-heavy basslines, melodic synths with funk and jazz influences, and a warmth you can feel on the dancefloor. Elegant, deep and always danceable.", "b3": "He is co-founder of Xendo, a project that produces events, supports new generations of DJs and puts out digital releases. He is also co-founder of Xentido, the first listening bar in Alto Valle: a place that gives back to the community, opens up listening beyond electronic music and drives vinyl culture in the region.", "b4": "Right now he's preparing his Live Set 2027: 100% original music, the next chapter.", "kVid": "In the booth", "kDem": "Reference tracks", "kRel": "Discography", "intl": "International", "more": "And more...", "soon": "Coming soon", "c1": "100% original material", "c2": "In development", "c3": "Premiere 2027", "liveP": "Samos is building a Live Set format made entirely of his own music. That's why there are few recent releases: the idea is for the performance to sound completely fresh when it hits the dancefloor.", "kGal": "Gallery", "hGal": "Live", "cCrema": "Cream", "cOro": "Gold", "cNoche": "Night", "lgn": "Transparent PNG (2400 px) and vector SVG to print at any size.", "kRider": "Requirements", "rTech": "Tech setup", "rHosp": "Hospitality", "t1": "<b>Players:</b> Pioneer CDJ-3000, CDJ-2000NXS2 or XDJ-1000MK2 (minimum 2, network-linked)", "t2": "<b>Format:</b> USB (rekordbox)", "t3": "<b>Mixer:</b> Allen &amp; Heath Xone:96, Pioneer DJM-900NXS2 or DJM-V10", "t4": "<b>Monitors:</b> 2 booth monitors with independent volume control", "h1": "Unlimited cold still water and soft drinks", "h2": "Unlimited drinks from the bar", "h3": "Fan in the booth", "h4": "Ashtray", "h5": "Free guest list", "h6": "Transfers, accommodation and meal per diems"}, "pt": {"lead": "House na essência. Graves com <em>groove</em> e synths com alma de funk e jazz.", "b1": "Desde 2015, Samos constrói sets que passam pelo Electro, Minimal, Tech House e Trance sem nunca perder seu ponto de partida: o House. É um DJ que escuta a pista e conduz a viagem com paciência, cuidando do pulso do início ao fim.", "b2": "Seu som tem identidade própria. Linhas de baixo cheias de groove, synths melódicos com influências de funk e jazz, e um calor que se sente na pista. Elegante, profundo e sempre dançante.", "b3": "É cofundador da Xendo, um projeto que produz eventos, impulsiona novas gerações de DJs e lança música digital. Também é cofundador do Xentido, o primeiro listening bar do Alto Valle: um lugar que contribui com a comunidade, abre a escuta para além da música eletrônica e fortalece a cultura do vinil na região.", "b4": "Hoje prepara seu Live Set 2027: 100% música própria, o próximo capítulo.", "kVid": "Na cabine", "kDem": "Faixas de referência", "kRel": "Lançamentos", "intl": "Internacionais", "more": "Entre outros...", "soon": "Em breve", "c1": "100% material próprio", "c2": "Em desenvolvimento", "c3": "Estreia 2027", "liveP": "Samos está construindo um formato de Live Set com música 100% própria. Por isso há poucos lançamentos recentes: a ideia é que a performance soe totalmente nova quando chegar à pista.", "kGal": "Galeria", "hGal": "Ao vivo", "cCrema": "Creme", "cOro": "Ouro", "cNoche": "Noite", "lgn": "PNG com fundo transparente (2400 px) e SVG vetorial para imprimir em qualquer tamanho.", "kRider": "Requisitos", "rTech": "Setup técnico", "rHosp": "Hospitalidade", "t1": "<b>Players:</b> Pioneer CDJ-3000, CDJ-2000NXS2 ou XDJ-1000MK2 (mínimo 2, linkados em rede)", "t2": "<b>Formato:</b> USB (rekordbox)", "t3": "<b>Mixer:</b> Allen &amp; Heath Xone:96, Pioneer DJM-900NXS2 ou DJM-V10", "t4": "<b>Monitores:</b> 2 monitores de cabine com controle de volume independente", "h1": "Água sem gás gelada e refrigerantes à vontade", "h2": "Bebidas do bar à vontade", "h3": "Ventilador na cabine", "h4": "Cinzeiro", "h5": "Lista de convidados free", "h6": "Transporte, hospedagem e ajuda de custo para alimentação"}, "zh": {"lead": "以 House 为核心。充满 <em>groove</em> 的低音，带着放克与爵士灵魂的合成器。", "b1": "自 2015 年起，Samos 的 DJ 演出游走于 Electro、Minimal、Tech House 与 Trance 之间，却始终不离其根本：House。他善于聆听舞池，耐心铺陈每一段旅程，从头到尾牢牢把握律动。", "b2": "他的声音有着鲜明的个人特色：充满律动的低音线、带有放克与爵士色彩的旋律合成器，以及在舞池中真切可感的温度。优雅、深邃，始终让人想跳舞。", "b3": "他是 Xendo 的联合创始人。Xendo 策划活动、扶持新一代 DJ，并发行数字作品。他也是 Xentido 的联合创始人——Alto Valle 地区第一家聆听酒吧（listening bar），一个回馈社区、让聆听超越电子音乐、推动当地黑胶文化的空间。", "b4": "目前他正在筹备 2027 Live Set：100% 原创音乐，开启新篇章。", "kVid": "DJ 台上", "kDem": "参考曲目", "kRel": "作品发行", "intl": "国际", "more": "等等……", "soon": "即将推出", "c1": "100% 原创", "c2": "制作中", "c3": "2027 首演", "liveP": "Samos 正在打造一套完全由原创音乐构成的 Live Set。因此近期发行的作品不多：目的是让演出登上舞池时，听起来完全新鲜。", "kGal": "图库", "hGal": "现场", "cCrema": "奶油色", "cOro": "金色", "cNoche": "夜色", "lgn": "透明背景 PNG（2400 px）与矢量 SVG，可按任意尺寸印刷。", "nBio": "简介", "nVid": "视频", "nDem": "小样", "nRel": "发行", "nRef": "合作艺人", "nLive": "Live 2027", "nPh": "照片", "nLogo": "标志", "kRider": "演出要求", "rTech": "技术设备", "rHosp": "接待要求", "t1": "<b>播放器：</b>Pioneer CDJ-3000、CDJ-2000NXS2 或 XDJ-1000MK2（至少 2 台，网络联机）", "t2": "<b>格式：</b>USB（rekordbox）", "t3": "<b>混音台：</b>Allen &amp; Heath Xone:96、Pioneer DJM-900NXS2 或 DJM-V10", "t4": "<b>监听：</b>2 台 DJ 台监听音箱，可独立调节音量", "h1": "冰镇无气矿泉水与软饮，不限量", "h2": "酒吧饮品，不限量", "h3": "DJ 台配备风扇", "h4": "烟灰缸", "h5": "免费嘉宾名单", "h6": "交通、住宿及餐饮补贴", "nRider": "技术要求"}};
+const iEls=()=>document.querySelectorAll("[data-t]");
+iEls().forEach(e=>{I18N.es[e.dataset.t]=I18N.es[e.dataset.t]||e.innerHTML;});
+let curL="es";
+const setLang=l=>{if(!I18N[l])l="es";curL=l;const d=I18N[l];iEls().forEach(e=>{const v=d[e.dataset.t]??I18N.es[e.dataset.t];if(v!=null)e.innerHTML=v;});
+  document.documentElement.lang=l==="zh"?"zh-Hans":l;$("lgc").textContent=l.toUpperCase();
+  document.querySelectorAll("#lgm button").forEach(b=>b.setAttribute("aria-current",b.dataset.l===l));
+  try{localStorage.setItem("samosLang",l)}catch(e){}};
+const lgb=$("lgb"),lgm=$("lgm");
+const lgOpen=o=>{lgm.classList.toggle("open",o);lgb.setAttribute("aria-expanded",o);};
+lgb.addEventListener("click",e=>{e.stopPropagation();lgOpen(!lgm.classList.contains("open"));});
+lgm.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.l);lgOpen(false);}));
+document.addEventListener("click",e=>{if(!$("lang").contains(e.target))lgOpen(false);});
+addEventListener("keydown",e=>{if(e.key==="Escape")lgOpen(false);});
+let saved=null;try{saved=localStorage.getItem("samosLang")}catch(e){}
+const nl=(navigator.language||"es").slice(0,2).toLowerCase();
+setLang(saved||(I18N[nl]?nl:(nl==="es"?"es":"en")));
+}
+</script>
+</body>
+</html>
