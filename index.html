@@ -461,6 +461,8 @@ const paint=()=>{if(cur<0)return;const r=rowEl(cur),p=audio.duration?audio.curre
   const bs=r.querySelectorAll(".bar i");bs.forEach((b,j)=>b.classList.toggle("p",j/bs.length<p));
   const t=r.querySelector(".t");if(t)t.textContent=fmt(audio.currentTime)+" / "+fmt(audio.duration);};
 const setBtn=()=>document.querySelectorAll(".pi").forEach(r=>{const on=+r.dataset.i===cur&&!audio.paused;r.classList.toggle("playing",on);r.querySelector(".pb").innerHTML=on?PAUSE:PLAY;});
+const ART=[512,1024].map(n=>({src:new URL(`artwork-${n}.png`,location.href).href,sizes:`${n}x${n}`,type:"image/png"}));
+const setMS=i=>{if(!("mediaSession" in navigator)||typeof MediaMetadata==="undefined")return;try{const k=all[i];navigator.mediaSession.metadata=new MediaMetadata(k.a?{title:`${k.t} (${k.v||"Samos Remix"})`,artist:k.a,album:"SAMOS",artwork:ART}:{title:k.t,artist:"SAMOS",album:k.g||"SAMOS",artwork:ART});}catch(e){}};
 const ld=on=>{const r=cur>=0&&rowEl(cur);if(r)r.classList.toggle("loading",on);};
 audio.addEventListener("waiting",()=>ld(true));
 ["playing","pause","canplay"].forEach(ev=>audio.addEventListener(ev,()=>ld(false)));
@@ -468,10 +470,12 @@ audio.addEventListener("error",()=>{ld(false);const r=cur>=0&&rowEl(cur);if(r){r
 audio.addEventListener("timeupdate",paint);audio.addEventListener("play",setBtn);audio.addEventListener("pause",setBtn);audio.addEventListener("ended",setBtn);
 document.querySelectorAll(".pi").forEach(r=>{const i=+r.dataset.i;
   r.querySelector(".pb").addEventListener("click",async()=>{if(!all[i].mp3)return;
-    if(cur!==i){cur=i;audio.src=all[i].mp3;}
+    if(cur!==i){cur=i;audio.src=all[i].mp3;setMS(i);}
     try{if(audio.paused){ld(true);await audio.play();}else audio.pause();}catch(e){ld(false);setBtn();}});
   r.querySelector(".bar").addEventListener("click",e=>{if(cur!==i||!audio.duration)return;const b=e.currentTarget.getBoundingClientRect();audio.currentTime=(e.clientX-b.left)/b.width*audio.duration;paint();});
 });
+
+if("mediaSession" in navigator){const ms=navigator.mediaSession,pl=all.map((k,i)=>k.mp3?i:-1).filter(i=>i>=0);const go=d=>{if(cur<0)return;const j=pl[(pl.indexOf(cur)+d+pl.length)%pl.length],r=rowEl(j);r&&r.querySelector(".pb").click();};[["play",()=>audio.play()],["pause",()=>audio.pause()],["nexttrack",()=>go(1)],["previoustrack",()=>go(-1)]].forEach(([a,f])=>{try{ms.setActionHandler(a,f)}catch(e){}});}
 
 const pics=[["vivo-01","Pista llena al aire libre, vista desde la cabina","w"],["vivo-02","Set al aire libre en luz verde","t"],["vivo-03","Primer plano en la cabina","t"],["vivo-04","Manos en el Xone:96","w"],["vivo-05","Láseres cruzados sobre la pista","w"],["vivo-06","Pista llena bajo el truss","t"],["vivo-07","Club en luz azul desde atrás","w"],["vivo-08","Cabina bajo el neón","t"],["vivo-09","Pista en luz azul con láseres","s"],["vivo-10","Pioneer en primer plano","s"],["vivo-11","B2B frente a la pista","w"],["vivo-12","Túnel de láseres en blanco y negro","w"],
 ["retrato-xendo","Sesión de estudio con el tornamesa de Xendo","x"],["retrato","Sesión de estudio","x"],["retrato-radio","Sesión de estudio con radio y teléfono retro","x"]];
